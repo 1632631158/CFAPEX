@@ -1,6 +1,6 @@
 部署在 Cloudflare Workers / Pages 的代理订阅管理面板，单文件同时实现 VLESS / Trojan / XHTTP 多协议代理与图形化配置：/（值）进入面板，/sub 输出订阅
-获取最新代码及明文代码：> [✈️ Telegram 交流群](https://t.me/ROTOGE)) [✈️ Telegram 发布频道](https://t.me/ROTOGEGE))
-订阅开发者频道，支持开发者：[📺 YouTube 频道](https://www.youtube.com/@SHITOUGE))
+- **获取最新代码及明文代码**：> [✈️ Telegram 交流群](https://t.me/ROTOGE)) [✈️ Telegram 发布频道](https://t.me/ROTOGEGE))
+- **订阅开发者频道，支持开发者**：[📺 YouTube 频道](https://www.youtube.com/@SHITOUGE))
 # 特约赞助
 [最具性价比机场](https://d222.d222.xyz/register?code=rc9pidAK))
 
