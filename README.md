@@ -1,3 +1,10 @@
+部署在 Cloudflare Workers / Pages 的代理订阅管理面板，单文件同时实现 VLESS / Trojan / XHTTP 多协议代理与图形化配置：/UUID（或自定义路径）进入面板，/sub 输出订阅；内置节点优选器、节点数量控制、轮询下发、ECH 加密、落地与出站代理及地区 / 运营商 / IP 版本多维筛选，并新增 MASQUE / 家宽 三种节点模式与前后端分离部署形态。部署即用，绑定 KV 后改完即生效。
+
+获取最新代码及明文代码：> [✈️ Telegram 交流群](https://t.me/ROTOGE)) [✈️ Telegram 发布频道](https://t.me/ROTOGEGE))
+订阅开发者频道，支持开发者：[📺 YouTube 频道](https://www.youtube.com/@SHITOUGE))
+# 特约赞助
+[最具性价比机场](https://d222.d222.xyz/register?code=rc9pidAK))
+
 # CFAPEX ｜项目介绍与部署指南
 
 CFAPEX 是运行在 Cloudflare Workers / Pages 上的单文件代理与订阅管理面板，集成节点订阅、自定义优选 IP、Proxy IP、出站代理和可视化设置。通过浏览器管理配置，客户端使用一个自动识别格式的订阅地址获取兼容节点。
