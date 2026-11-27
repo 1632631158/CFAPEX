@@ -1,9 +1,9 @@
 > 部署在 Cloudflare Workers / Pages 的单文件代理面板，代码以 `CFAPEX_OBF_V1` 混淆形态发布。`/<A>` 进入图形化面板，`/s/<HMAC>` 输出订阅；同时支持 VLESS / Trojan / XHTTP 三种协议、地区优选与按地区中继、WebSocket / stream-one 两种承载方式，可用 KV 或 Cache API 保存配置，不绑定 KV 也能运行。
 
 >
-> #### [✈️ 超高性价比机场](https://d222.d222.xyz/register?code=rc9pidAK)  
-> #### 获取最新代码及明文代码：> [✈️ Telegram 交流群](https://t.me/ROTOGE)   [✈️ Telegram 发布频道](https://t.me/ROTOGEGE)
-> #### 订阅开发者频道，支持开发者：[📺 YouTube 频道](https://www.youtube.com/@SHITOUGE)  
+> ### [✈️ 超高性价比机场](https://d222.d222.xyz/register?code=rc9pidAK)  
+> ### 获取最新代码及明文代码：> [✈️ Telegram 交流群](https://t.me/ROTOGE)   [✈️ Telegram 发布频道](https://t.me/ROTOGEGE)
+> ### 订阅开发者频道，支持开发者：[📺 YouTube 频道](https://www.youtube.com/@SHITOUGE)  
 >
 ## 一、项目概述与兼容性
 
@@ -69,8 +69,8 @@
 - 中继前检查 TLS ClientHello，握手失败按指数退避冷却；节点可用性结果进程内缓存。
 
 ## 七、致谢
-- 感谢 [CFNext](https://github.com/PAICNI/CFNext/) 提供的滥用解决思路；
-- 感谢 [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel) 等 Cloudflare Worker 代理项目。
-- 感谢 [byJoey/CFnew](https://github.com/byJoey/cfnewl) 。
+- 感谢 [CFNext](https://github.com/PAICNI/CFNext/) 提供的滥用/部分功能解决思路；
+- 感谢 [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel) ；
+- 感谢 [byJoey/CFnew](https://github.com/byJoey/cfnewl) 等CF项目。
 - 感谢 mihomo / sing-box 社区与 MASQUE 协议的公开实现。
 - 感谢 Telegram 交流群与各位用户的反馈。
