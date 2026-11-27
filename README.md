@@ -71,4 +71,4 @@
 ## 七、致谢
 - 感谢 [CFNext](https://github.com/PAICNI/CFNext/) 提供的滥用/部分功能解决思路；
 - 感谢 [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel) ；
-- 感谢 [byJoey/CFnew](https://github.com/byJoey/cfnewl) 等CF项目。
+- 感谢 [byJoey/CFnew](https://github.com/byJoey/cfnewl) 等上游CF项目。
