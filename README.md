@@ -72,5 +72,3 @@
 - 感谢 [CFNext](https://github.com/PAICNI/CFNext/) 提供的滥用/部分功能解决思路；
 - 感谢 [cmliu/edgetunnel](https://github.com/cmliu/edgetunnel) ；
 - 感谢 [byJoey/CFnew](https://github.com/byJoey/cfnewl) 等CF项目。
-- 感谢 mihomo / sing-box 社区与 MASQUE 协议的公开实现。
-- 感谢 Telegram 交流群与各位用户的反馈。
