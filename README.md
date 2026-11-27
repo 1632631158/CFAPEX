@@ -1,7 +1,7 @@
 > 部署在 Cloudflare Workers / Pages 的单文件代理面板，代码以 `CFAPEX_OBF_V1` 混淆形态发布。`/<A>` 进入图形化面板，`/s/<HMAC>` 输出订阅；同时支持 VLESS / Trojan / XHTTP 三种协议、地区优选与按地区中继、WebSocket / stream-one 两种承载方式，可用 KV 或 Cache API 保存配置，不绑定 KV 也能运行。
 
 >
-> ### [✈️ 超高性价比机场](https://d222.d222.xyz/register?code=rc9pidAK)  
+> ### [✈️ 超高性价比机场](https://d222.d222.xyz/register?code=rc9pidAK)    [✈️ 高质量节点机场](https://www.beupisp.com/register?code=SNv4qxwq)
 > ### 获取最新代码及明文代码：> [✈️ Telegram 交流群](https://t.me/ROTOGE)   [✈️ Telegram 发布频道](https://t.me/ROTOGEGE)
 > ### 订阅开发者频道，支持开发者：[📺 YouTube 频道](https://www.youtube.com/@SHITOUGE)  
 >
